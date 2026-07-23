@@ -9,6 +9,16 @@
 **FlowRAG** is a lightweight continual learning framework for **dynamic retriever adaptation** in Retrieval-Augmented Generation (RAG).  
 It targets real-world RAG settings where document corpora evolve over time, requiring the retriever to **adapt to new domains** while **mitigating catastrophic forgetting** on previously learned knowledge.
 
+## Publication
+
+Senlei Zhang, Tongjun Shi, Dandan Song, Luan Zhang, Shuhao Zhang, Xiaofei
+Liao, and Hai Jin. "FlowRAG: Continual Learning for Dynamic Retriever in
+Retrieval-Augmented Generation." *Proceedings of the ACM Web Conference 2026*,
+pages 2160-2170, 2026.
+
+- Paper: https://doi.org/10.1145/3774904.3792361
+- Canonical code repository: https://github.com/CGCL-codes/FlowRAG
+
 ### Key Features
 
 - 🔄 **Continual Learning**: Seamlessly adapt to new domains without forgetting previous knowledge
@@ -29,7 +39,7 @@ It targets real-world RAG settings where document corpora evolve over time, requ
 - Git
 
 ```bash
-git clone https://github.com/intellistream/FlowRAG.git
+git clone https://github.com/CGCL-codes/FlowRAG.git
 cd FlowRAG
 conda env create -f environment.yml && conda activate flowrag
 pip install -e .
@@ -84,10 +94,22 @@ python -m src.evaluation.evaluator --exp_name flowrag_exp1 --num_tasks 4
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+## Citation
+
+```bibtex
+@inproceedings{zhang2026flowrag,
+  title = {{FlowRAG}: Continual Learning for Dynamic Retriever in Retrieval-Augmented Generation},
+  author = {Zhang, Senlei and Shi, Tongjun and Song, Dandan and Zhang, Luan and Zhang, Shuhao and Liao, Xiaofei and Jin, Hai},
+  booktitle = {Proceedings of the ACM Web Conference 2026},
+  pages = {2160--2170},
+  year = {2026},
+  doi = {10.1145/3774904.3792361}
+}
+```
+
 ## Acknowledgments
 
 - [Hugging Face Transformers](https://github.com/huggingface/transformers)
 - [Sentence Transformers](https://www.sbert.net/)
 - [Faiss](https://github.com/facebookresearch/faiss)
 - [vLLM](https://github.com/vllm-project/vllm)
-
